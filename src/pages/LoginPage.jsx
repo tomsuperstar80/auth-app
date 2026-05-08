@@ -27,12 +27,12 @@ export default function LoginPage({ onSwitch }) {
   return (
     <div className="min-h-screen bg-gradient-to-br from-indigo-50 to-blue-100 flex items-center justify-center p-4">
       <div className="bg-white rounded-2xl shadow-lg w-full max-w-md p-8">
-        <h1 className="text-2xl font-bold text-gray-800 mb-1">Welcome back</h1>
-        <p className="text-gray-500 text-sm mb-6">Sign in to your account</p>
+        <h1 className="text-2xl font-bold text-gray-800 mb-1">欢迎回来</h1>
+        <p className="text-gray-500 text-sm mb-6">登录您的账户</p>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">Email</label>
+            <label className="block text-sm font-medium text-gray-700 mb-1">电子邮件</label>
             <input
               type="email"
               name="email"
@@ -45,7 +45,7 @@ export default function LoginPage({ onSwitch }) {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">Password</label>
+            <label className="block text-sm font-medium text-gray-700 mb-1">密码</label>
             <input
               type="password"
               name="password"
@@ -68,14 +68,14 @@ export default function LoginPage({ onSwitch }) {
             disabled={loading}
             className="w-full bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-semibold rounded-lg py-2.5 text-sm transition"
           >
-            {loading ? 'Signing in…' : 'Sign in'}
+            {loading ? '登录中…' : '登录'}
           </button>
         </form>
 
         <p className="text-center text-sm text-gray-500 mt-6">
-          Don't have an account?{' '}
+          还没有账户？{' '}
           <button onClick={onSwitch} className="text-indigo-600 font-medium hover:underline">
-            Sign up
+            立即注册
           </button>
         </p>
       </div>
